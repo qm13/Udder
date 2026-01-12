@@ -13,6 +13,11 @@ struct ContentView: View {
             Text("Udder")
                 .font(.system(size: 48, weight: .bold))
             Text("Fresh milk on demand")
+            Image("funnycow")
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+                .frame(width: 300, height: 300, alignment: .center)
+                .padding(100)
         }
     }
 }
